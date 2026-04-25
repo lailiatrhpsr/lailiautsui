@@ -136,7 +136,7 @@ header .container {
     transform: translateX(-50%);
     font-family: var(--font-heading);
     font-size: 2rem;
-    letter-spacing: 8px; /* Memberikan kesan mewah */
+    letter-spacing: 8px; 
     text-transform: uppercase;
     white-space: nowrap;
 }
@@ -223,7 +223,7 @@ header .container {
 
 .logo-grid img {
     height: 30px;
-    filter: brightness(0) invert(1); /* Logo hitam jadi putih */
+    filter: brightness(0) invert(1);
     opacity: 0.7;
     transition: 0.3s;
 }
@@ -239,9 +239,9 @@ header .container {
 .feature-item.reverse .feat-text { direction: ltr; }
 .feat-img-main, .feat-img-inset { 
     position: relative; 
-    z-index: 2; /* Menjamin gambar berada di depan kotak */
-    width: 90%; /* Memberi ruang agar kotak emas di belakang terlihat */
-    box-shadow: 0 15px 35px rgba(0,0,0,0.1); /* Bayangan mewah */
+    z-index: 2;
+    width: 90%; 
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1); 
 }
 
 .feat-text h2 {
